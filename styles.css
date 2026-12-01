@@ -1,0 +1,52 @@
+body {
+    background-color: aliceblue;
+    color: darkslategray;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #1E6091;
+    background-color: #D8F3DC;
+    border: 4px solid #2D6A4F;
+    border-radius: 15px;
+    text-align: center;
+}
+
+h2 {
+    color: #e67e22;
+    border-bottom: 3px dashed rgb(52, 152, 219);
+}
+
+blockquote {
+    background-color: hsl(145, 50%, 85%);
+    color: hsl(150, 60%, 20%);
+    border: 4px dotted purple;
+    border-radius: 10px;
+}
+
+/* Para añadir transparencia debemos utilizar rgba o hsla y establecer un valor alfa entre 0 y 1. */
+
+img {
+    width: 350px;
+    border: 5px solid darkgreen;
+    border-radius: 20px;
+}
+
+/* El borde solid es una linea continua, el borde dashed es una linea discontinua y el borde dotted es una linea de puntos. */
+
+p {
+    font-size: 18px;
+}
+
+p, blockquote {
+    padding: 10px;
+}
+
+a {
+    color: #0077B6;
+    text-decoration: none;
+    border-style: double;
+    
+}
+
+/* El borde double tiene dos lineas divididas por un espacio vacío, mientras que el borde solid es... solido. */
