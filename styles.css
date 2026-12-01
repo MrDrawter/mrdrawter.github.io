@@ -26,7 +26,13 @@ blockquote {
 
 /* Para añadir transparencia debemos utilizar rgba o hsla y establecer un valor alfa entre 0 y 1. */
 
-img,video {
+img {
+    width: 350px;
+    border: 5px solid darkgreen;
+    border-radius: 20px;
+}
+
+video {
     width: 350px;
     border: 5px solid darkgreen;
     border-radius: 20px;
